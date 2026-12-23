@@ -3,15 +3,8 @@
 # Interactive Portfolio Dashboard using Shiny, quantmod and ggplot2
 #
 # Student: Usman
-# Course: REPLACE_WITH_COURSE_CODE
+# Course: Data Science Tools and Techniques 
 # Data source: Yahoo Finance (via quantmod)
-
-# Notes:
-# - This is an educational technical-analysis dashboard, not investment advice.
-# - RSI and MACD are shown in separate panels because their scales differ
-#   from stock prices. Moving averages and Buy/Sell markers are overlaid
-#   directly on the price chart.
-# ================================================================
 
 
 # ---------------------------
